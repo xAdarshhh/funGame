@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe by Adarsh</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li>MyTicTacToe.com</li>
+        </ul>
+    </nav>
+
+    <div class="main-container">
+        <div class="player-setup">
+            <h2>Enter Player Names</h2>
+            <input type="text" id="player1" placeholder="Player 1 Name" value="Player X">
+            <input type="text" id="player2" placeholder="Player 2 Name" value="Player O">
+            <div class="game-mode">
+                <button id="pvpButton" class="mode-button active-mode">Player vs Player</button>
+                <button id="pvcButton" class="mode-button">Player vs Bot</button>
+            </div>
+        </div>
+
+        <div class="game-container">
+            <div class="container">
+                <div class="line"></div>
+                <div class="box"><span class="boxtext"></span></div>
+                <div class="box"><span class="boxtext"></span></div>
+                <div class="box"><span class="boxtext"></span></div>
+                <div class="box"><span class="boxtext"></span></div>
+                <div class="box"><span class="boxtext"></span></div>
+                <div class="box"><span class="boxtext"></span></div>
+                <div class="box"><span class="boxtext"></span></div>
+                <div class="box"><span class="boxtext"></span></div>
+                <div class="box"><span class="boxtext"></span></div>
+            </div>
+            
+            <div class="game-info">
+                <h1>Welcome to Tic-Tac-Toe <small>by Adarsh</small></h1>
+                <h2 class="info">Turn for Player X</h2>
+                <div class="imgbox">
+                    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3N2eGU2bWV1ajJkMnlzbXNkaW4yYjF2a2d2NWdxN2E1ZGp6ZWVrdyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/tsX3YMWYzDPjAARfeg/giphy.gif" alt="Winner!">
+                </div>
+                <button id="reset" title="Reset the board for a new round!">Reset</button>
+            </div>
+        </div>
+
+        <div class="leaderboard-container">
+            <h2>🏆 Leaderboard 🏆</h2>
+            <div class="leaderboard">
+                <div id="p1-score-card" class="score-card">
+                    <span id="p1-name">Player X</span>
+                    <span id="p1-score">0</span>
+                    <span id="p1-status"></span>
+                </div>
+                <div id="p2-score-card" class="score-card">
+                    <span id="p2-name">Player O</span>
+                    <span id="p2-score">0</span>
+                    <span id="p2-status"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
